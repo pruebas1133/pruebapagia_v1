@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caso TESCHIPIZZA | NEXORA PM Consulting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <svg width="38" height="38" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,6 88,28 88,72 50,94 12,72 12,28" stroke="#00A8CC" stroke-width="5" fill="#091B2C"/>
+          <polygon points="50,20 75,35 75,65 50,80 25,65 25,35" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+          <rect x="35" y="55" width="7" height="14" fill="#00A8CC"/>
+          <rect x="46" y="47" width="7" height="22" fill="#00A8CC"/>
+          <rect x="57" y="38" width="7" height="31" fill="#FFFFFF"/>
+          <polyline points="34,52 48,40 56,45 68,31" stroke="#00A8CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">NEXORA PM</span>
+          <span class="brand-sub">CONSULTING</span>
+        </div>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-btn">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-btn">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav-btn">12 Servicios</a></li>
+          <li><a href="caso-teschipizza.html" class="nav-btn active">Caso TESCHIPIZZA</a></li>
+          <li><a href="equipo.html" class="nav-btn">Equipo</a></li>
+          <li><a href="contacto.html" class="nav-btn">Contacto</a></li>
+          <li id="nav-solicitudes" style="display:none;"><a href="solicitudes.html" class="nav-btn">Solicitudes <span id="pending-badge" class="nav-badge">0</span></a></li>
+          <li id="nav-auth"><a href="login.html" class="nav-btn">Iniciar Sesión</a></li>
+          <li id="nav-register"><a href="registro.html" class="nav-btn nav-btn-register">Regístrate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section case-section">
+      <div class="container">
+        <div class="back-bar">
+          <button type="button" id="btn-regresar" class="btn-back">← Regresar</button>
+        </div>
+        <div class="section-header">
+          <span class="section-tag">Caso Empresarial Aplicado</span>
+          <h2>TESCHIPIZZA Smart Kitchen</h2>
+          <p style="color: #CBD5E0;">Selecciona cada apartado para consultar la información específica de la gestión del proyecto.</p>
+        </div>
+
+        <div class="case-tabs">
+          <button type="button" class="case-tab-btn active" data-case="resumen">1. Resumen y Problemática</button>
+          <button type="button" class="case-tab-btn" data-case="alcance">2. Alcance y Cronograma</button>
+          <button type="button" class="case-tab-btn" data-case="estimacion">3. Estimación IFPUG y Costos</button>
+          <button type="button" class="case-tab-btn" data-case="riesgos">4. Riesgos y Calidad (QA)</button>
+          <button type="button" class="case-tab-btn" data-case="flujo">5. Flujo de Cocina Inteligente</button>
+        </div>
+
+        <div id="case-resumen" class="case-panel active">
+          <div class="case-grid">
+            <div class="case-box">
+              <h3>Problemática Detectada</h3>
+              <ul class="case-list">
+                <li>Fallas en la coordinación de pedidos durante horarios de alta demanda estudiantil y familiar.</li>
+                <li>Registros manuales lentos y confusiones al personalizar ingredientes.</li>
+                <li>Demoras en el horneado e inconsistencias en el uso de insumos.</li>
+                <li>Falta de claridad para dar seguimiento oportuno a cada orden.</li>
+              </ul>
+            </div>
+            <div class="case-box">
+              <h3>Solución Estructurada por NEXORA</h3>
+              <ul class="case-list">
+                <li>Sistema web para elegir y personalizar una pizza en menos de un minuto.</li>
+                <li>Generación automática de folio digital de seguimiento en tiempo real.</li>
+                <li>Avisos al cliente desde la preparación y horneado hasta la entrega.</li>
+                <li>Dirección integral aplicando los 12 servicios del catálogo de NEXORA.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="case-metrics">
+            <div class="metric"><strong>&lt; 1 min</strong><span>Personalización de pedido</span></div>
+            <div class="metric"><strong>100%</strong><span>Seguimiento con folio digital</span></div>
+            <div class="metric"><strong>12 Servicios</strong><span>Aplicados de inicio a cierre</span></div>
+          </div>
+        </div>
+
+        <div id="case-alcance" class="case-panel">
+          <div class="case-grid">
+            <div class="case-box">
+              <h3>Definición del Alcance (PMBOK)</h3>
+              <ul class="case-list">
+                <li><strong>Responsable:</strong> Carpio Cardona Alan Yael (Servicios 2 y 3).</li>
+                <li><strong>Entregables clave:</strong> Acta Constitutiva, declaración de alcance y matriz de requisitos.</li>
+                <li><strong>Módulos incluidos:</strong> Catálogo interactivo, personalizador, tablero de cocina y rastreo por folio.</li>
+                <li><strong>Exclusiones controladas:</strong> Pasarela bancaria externa sujeta a control de cambios.</li>
+              </ul>
+            </div>
+            <div class="case-box">
+              <h3>Planificación y Cronograma</h3>
+              <ul class="case-list">
+                <li>Estructura de Desglose de Trabajo (EDT/WBS) dividida por fases.</li>
+                <li>Definición de dependencias, ruta crítica e hitos de revisión semanal.</li>
+                <li>Diagrama de Gantt para coordinar diseño, desarrollo, pruebas y despliegue.</li>
+                <li>Seguimiento de avances mediante reportes periódicos de la PMO.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="case-estimacion" class="case-panel">
+          <div class="case-grid">
+            <div class="case-box">
+              <h3>Estimación Funcional (IFPUG)</h3>
+              <ul class="case-list">
+                <li><strong>Responsable:</strong> Cruz Aguilar Gabriel (Servicios 4, 5 y 6).</li>
+                <li>Conteo de Puntos de Función ajustados (entradas, salidas, consultas y archivos lógicos).</li>
+                <li>Cálculo objetivo del esfuerzo en horas-hombre y duración estimada del desarrollo.</li>
+                <li>Base métrica para evitar estimaciones empíricas o subdimensionadas.</li>
+              </ul>
+            </div>
+            <div class="case-box">
+              <h3>Presupuesto y Control de Costos</h3>
+              <ul class="case-list">
+                <li>Desglose de costos de personal técnico, infraestructura web y licenciamiento.</li>
+                <li>Reserva de contingencia vinculada a la matriz de riesgos del proyecto.</li>
+                <li>Monitoreo continuo de desviaciones presupuestales durante cada fase.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="case-riesgos" class="case-panel">
+          <div class="case-grid">
+            <div class="case-box">
+              <h3>Gestión de Riesgos</h3>
+              <ul class="case-list">
+                <li><strong>Responsable:</strong> Luján Vázquez José Eduardo (Servicio 9).</li>
+                <li>Identificación de riesgos técnicos (caída de red en horas pico) y operativos (cambios de menú).</li>
+                <li>Clasificación por probabilidad e impacto en matriz de riesgos.</li>
+                <li>Planes de mitigación y contingencia listos para activarse ante incidentes.</li>
+              </ul>
+            </div>
+            <div class="case-box">
+              <h3>Aseguramiento de Calidad y Cierre</h3>
+              <ul class="case-list">
+                <li><strong>Responsable:</strong> Martínez Crisanto Nancy (Servicios 10 y 12).</li>
+                <li>Plan de Calidad alineado a estándares <strong>IEEE 730</strong> e <strong>ISO/IEC 25010</strong>.</li>
+                <li>Pruebas de usabilidad, tiempos de respuesta y exactitud en los folios de pedido.</li>
+                <li>Auditoría final, evaluación de resultados y documentación de lecciones aprendidas.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="case-flujo" class="case-panel">
+          <div class="case-grid">
+            <div class="case-box">
+              <h3>Etapas del Pedido en Tiempo Real</h3>
+              <ul class="case-list">
+                <li><strong>1. Captura (&lt; 1 min):</strong> El cliente selecciona masa, tamaño e ingredientes y recibe su folio digital.</li>
+                <li><strong>2. Preparación:</strong> La orden entra automáticamente al tablero de cocina sin comandas en papel.</li>
+                <li><strong>3. Horneado:</strong> Control de tiempos por lote para evitar retrasos en horas pico.</li>
+                <li><strong>4. Listo / Entrega:</strong> Aviso inmediato al cliente para recolección o envío.</li>
+              </ul>
+            </div>
+            <div class="case-box">
+              <h3>Control de Cambios y Recursos</h3>
+              <ul class="case-list">
+                <li><strong>Seguimiento y Cambios:</strong> Montaño San Agustín Miguel Ángel (Servicios 8 y 11).</li>
+                <li><strong>Recursos y RACI:</strong> Presa de Mata José Yair (Servicio 7).</li>
+                <li>Cualquier ajuste al flujo se solicita iniciando sesión en el portal de <a href="login.html" style="color: #00A8CC; font-weight: 700;">NEXORA PM</a>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>NEXORA PM Consulting S.A. de C.V.</strong> — "Precisión y control en cada proyecto."</p>
+    <p>Proyecto Final · Gestión de Proyectos de Software · Grupo 7ISC21 · Docente: Álvarez Cruz Zita Concepción</p>
+    <p>Tecnológico de Estudios Superiores de Chimalhuacán (TESCHI) · Ingeniería en Sistemas Computacionales · 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
