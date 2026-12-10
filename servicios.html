@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12 Servicios | NEXORA PM Consulting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <svg width="38" height="38" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,6 88,28 88,72 50,94 12,72 12,28" stroke="#00A8CC" stroke-width="5" fill="#091B2C"/>
+          <polygon points="50,20 75,35 75,65 50,80 25,65 25,35" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+          <rect x="35" y="55" width="7" height="14" fill="#00A8CC"/>
+          <rect x="46" y="47" width="7" height="22" fill="#00A8CC"/>
+          <rect x="57" y="38" width="7" height="31" fill="#FFFFFF"/>
+          <polyline points="34,52 48,40 56,45 68,31" stroke="#00A8CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">NEXORA PM</span>
+          <span class="brand-sub">CONSULTING</span>
+        </div>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-btn">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-btn">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav-btn active">12 Servicios</a></li>
+          <li><a href="caso-teschipizza.html" class="nav-btn">Caso TESCHIPIZZA</a></li>
+          <li><a href="equipo.html" class="nav-btn">Equipo</a></li>
+          <li><a href="contacto.html" class="nav-btn">Contacto</a></li>
+          <li id="nav-solicitudes" style="display:none;"><a href="solicitudes.html" class="nav-btn">Solicitudes <span id="pending-badge" class="nav-badge">0</span></a></li>
+          <li id="nav-auth"><a href="login.html" class="nav-btn">Iniciar Sesión</a></li>
+          <li id="nav-register"><a href="registro.html" class="nav-btn nav-btn-register">Regístrate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section">
+      <div class="container">
+        <div class="back-bar">
+          <button type="button" id="btn-regresar" class="btn-back">← Regresar</button>
+        </div>
+        <div class="section-header">
+          <span class="section-tag">Portafolio Profesional</span>
+          <h2>Catálogo de 12 Servicios Especializados</h2>
+          <p>Cubrimos el ciclo completo de administración y dirección para que cada desarrollo sea viable, medible y eficaz.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card"><span class="service-num">Servicio 01</span><h3>Consultoría Inicial y Selección</h3><p>Diagnóstico de necesidades, viabilidad estratégica y selección estructurada de proyectos tecnológicos.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 02</span><h3>Definición del Alcance</h3><p>Delimitación formal de objetivos, requisitos y entregables en el Acta Constitutiva alineada a PMBOK.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 03</span><h3>Planificación y Cronogramas</h3><p>Estructuración de la EDT/WBS, dependencias, hitos críticos y diagramas de Gantt.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 04</span><h3>Estimación de Puntos de Función</h3><p>Dimensionamiento objetivo del tamaño funcional del software bajo lineamientos IFPUG.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 05</span><h3>Cálculo de Esfuerzo y Tiempos</h3><p>Proyección realista de horas-hombre y duración total basada en métricas de tamaño funcional.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 06</span><h3>Presupuesto y Control de Costos</h3><p>Elaboración de presupuestos detallados, inversión estimada y monitoreo financiero.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 07</span><h3>Gestión de Recursos</h3><p>Diseño de organigramas de proyecto, matrices RACI y asignación de personal e infraestructura.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 08</span><h3>Seguimiento y Monitoreo</h3><p>Implementación de tableros de control e informes periódicos para medir el progreso real.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 09</span><h3>Gestión de Riesgos</h3><p>Identificación mediante matriz de riesgos, con planes de mitigación y contingencia.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 10</span><h3>Gestión de Calidad (QA)</h3><p>Plan de Calidad basado en métricas y estándares como IEEE 730 e ISO/IEC 25010.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 11</span><h3>Control de Cambios</h3><p>Evaluación formal de impactos ante solicitudes de cambio y ejecución de acciones correctivas.</p></div>
+          <div class="service-card"><span class="service-num">Servicio 12</span><h3>Auditoría, Evaluación y Cierre</h3><p>Auditorías de cumplimiento, evaluación final de resultados y documentación de lecciones aprendidas.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>NEXORA PM Consulting S.A. de C.V.</strong> — "Precisión y control en cada proyecto."</p>
+    <p>Proyecto Final · Gestión de Proyectos de Software · Grupo 7ISC21 · Docente: Álvarez Cruz Zita Concepción</p>
+    <p>Tecnológico de Estudios Superiores de Chimalhuacán (TESCHI) · Ingeniería en Sistemas Computacionales · 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión y Seguimiento | NEXORA PM Consulting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <svg width="38" height="38" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,6 88,28 88,72 50,94 12,72 12,28" stroke="#00A8CC" stroke-width="5" fill="#091B2C"/>
+          <polygon points="50,20 75,35 75,65 50,80 25,65 25,35" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+          <rect x="35" y="55" width="7" height="14" fill="#00A8CC"/>
+          <rect x="46" y="47" width="7" height="22" fill="#00A8CC"/>
+          <rect x="57" y="38" width="7" height="31" fill="#FFFFFF"/>
+          <polyline points="34,52 48,40 56,45 68,31" stroke="#00A8CC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">NEXORA PM</span>
+          <span class="brand-sub">CONSULTING</span>
+        </div>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-btn">Inicio</a></li>
+          <li><a href="nosotros.html" class="nav-btn">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav-btn">12 Servicios</a></li>
+          <li><a href="caso-teschipizza.html" class="nav-btn">Caso TESCHIPIZZA</a></li>
+          <li><a href="equipo.html" class="nav-btn">Equipo</a></li>
+          <li><a href="contacto.html" class="nav-btn">Contacto</a></li>
+          <li id="nav-solicitudes" style="display:none;"><a href="solicitudes.html" class="nav-btn active">Solicitudes <span id="pending-badge" class="nav-badge">0</span></a></li>
+          <li id="nav-auth"><a href="login.html" class="nav-btn">Iniciar Sesión</a></li>
+          <li id="nav-register"><a href="registro.html" class="nav-btn nav-btn-register">Regístrate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-section">
+      <div class="container">
+        <div class="back-bar">
+          <button type="button" id="btn-regresar" class="btn-back">← Regresar</button>
+        </div>
+
+        <div id="auth-required" class="card" style="text-align:center; max-width:560px; margin: 0 auto; display:none;">
+          <h3>Acceso restringido</h3>
+          <p style="margin: 12px 0 20px;">Inicia sesión con una cuenta verificada como <strong>Cliente</strong> (para solicitar o cancelar proyectos) o como <strong>Administrador</strong> (para aprobar y dar seguimiento).</p>
+          <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+            <a href="login.html" class="btn btn-primary">Iniciar Sesión</a>
+            <a href="registro.html" class="btn btn-outline-dark">Regístrate</a>
+          </div>
+        </div>
+
+        <div id="portal-content" style="display:none;">
+          <div class="session-banner">
+            <div>
+              <span id="session-role-badge" class="status-badge"></span>
+              <strong id="session-user-name" style="margin-left: 8px; word-break: break-word;"></strong>
+            </div>
+            <button type="button" id="btn-logout" class="btn-reject" style="flex:none; padding: 10px 18px;">Cerrar sesión</button>
+          </div>
+
+          <div id="client-request-box" class="contact-wrapper" style="margin-bottom: 36px; display:none;">
+            <h3 style="margin-bottom: 14px;">Solicitar Gestión de Proyecto</h3>
+            <form id="client-form">
+              <div class="form-group">
+                <label for="cli-proyecto">Nombre del proyecto o empresa</label>
+                <input type="text" id="cli-proyecto" placeholder="Ej. Sistema de Inventarios" required />
+              </div>
+              <div class="form-group">
+                <label for="cli-servicio">Tipo de gestión solicitada</label>
+                <select id="cli-servicio">
+                  <option>Gestión integral (12 servicios)</option>
+                  <option>Consultoría inicial y selección de proyectos</option>
+                  <option>Definición de alcance y cronograma (PMBOK)</option>
+                  <option>Estimación IFPUG, tiempos y presupuesto</option>
+                  <option>Gestión de riesgos y aseguramiento de calidad</option>
+                  <option>Control de cambios y desviaciones</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cli-desc">Descripción de lo que necesitas gestionar</label>
+                <textarea id="cli-desc" rows="3" placeholder="Explica brevemente el objetivo del proyecto..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%;">Enviar Solicitud de Gestión</button>
+              <div id="client-feedback" class="form-feedback">¡Solicitud enviada! Puedes consultar su avance o cancelarla abajo si cambias de opinión.</div>
+            </form>
+          </div>
+
+          <div class="section-header" style="margin-bottom: 24px;">
+            <span class="section-tag">Control de PMO y Seguimiento</span>
+            <h2 id="portal-title">Solicitudes y Seguimiento de Proyectos</h2>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card"><strong id="stat-total">0</strong><span>Total</span></div>
+            <div class="stat-card pending"><strong id="stat-pendientes">0</strong><span>Pendientes</span></div>
+            <div class="stat-card approved"><strong id="stat-aprobadas">0</strong><span>Aprobadas</span></div>
+            <div class="stat-card rejected"><strong id="stat-rechazadas">0</strong><span>No aprobadas</span></div>
+            <div class="stat-card canceled"><strong id="stat-canceladas">0</strong><span>Canceladas</span></div>
+          </div>
+
+          <div class="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="todas">Todas</button>
+            <button type="button" class="filter-btn" data-filter="pendiente">Pendientes</button>
+            <button type="button" class="filter-btn" data-filter="aprobada">Aprobadas</button>
+            <button type="button" class="filter-btn" data-filter="rechazada">No aprobadas</button>
+            <button type="button" class="filter-btn" data-filter="cancelada">Canceladas</button>
+          </div>
+
+          <div id="requests-list" class="requests-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>NEXORA PM Consulting S.A. de C.V.</strong> — "Precisión y control en cada proyecto."</p>
+    <p>Proyecto Final · Gestión de Proyectos de Software · Grupo 7ISC21 · Docente: Álvarez Cruz Zita Concepción</p>
+    <p>Tecnológico de Estudios Superiores de Chimalhuacán (TESCHI) · Ingeniería en Sistemas Computacionales · 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
